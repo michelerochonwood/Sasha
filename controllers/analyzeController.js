@@ -1018,11 +1018,11 @@ const openai =
     const response =
       await openai.responses.create({
         model:
-          'gpt-5-mini',
+          (process.env.SASHA_OPENAI_MODEL || 'gpt-6.1-terra'),
 
         reasoning: {
           effort:
-            'minimal'
+            'low'
         },
 
         instructions: `

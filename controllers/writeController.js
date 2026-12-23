@@ -1902,10 +1902,10 @@ ${JSON.stringify(context, null, 2)}
     );
 
     const response = await openai.responses.create({
-      model: 'gpt-5-mini',
+      model: (process.env.SASHA_OPENAI_MODEL || 'gpt-6.1-terra'),
 
       reasoning: {
-        effort: 'minimal'
+        effort: 'low'
       },
 
       instructions,
@@ -2575,7 +2575,7 @@ ${JSON.stringify(context, null, 2)}
 
     const response = await openai.responses.create({
 
-      model: 'gpt-5-mini',
+      model: (process.env.SASHA_OPENAI_MODEL || 'gpt-6.1-terra'),
 
       reasoning: {
         effort: 'medium'
