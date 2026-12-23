@@ -699,6 +699,90 @@ rfpAnalysis: {
   default: {}
 },
 
+/* =====================================================
+   PROPOSAL PLAN
+===================================================== */
+
+plan: {
+  type: mongoose.Schema.Types.Mixed,
+  default: () => ({
+    schedule: [],
+    responsibilities: [],
+    milestones: [],
+    production: [],
+    practices: {}
+  })
+},
+
+/* =====================================================
+   WIN STRATEGY
+===================================================== */
+
+winStrategy: {
+  type: mongoose.Schema.Types.Mixed,
+  default: () => ({
+    client: '',
+    project: '',
+    issues: '',
+    criticalSuccessFactors: '',
+    unknowns: '',
+    relevantExperience: '',
+    evidence: '',
+    team: '',
+    differentiation: '',
+    winArgument: '',
+    clientPriorities: '',
+    relevantOffer: '',
+    projectEvidence: '',
+    personnelEvidence: '',
+    summary: '',
+    updatedAt: null
+  })
+},
+
+/* =====================================================
+   USER OVERRIDES
+===================================================== */
+
+userOverrides: [
+  {
+    workProduct: {
+      type: String,
+      default: ''
+    },
+
+    target: {
+      type: String,
+      default: ''
+    },
+
+    summary: {
+      type: String,
+      default: ''
+    },
+
+    complianceConflict: {
+      type: Boolean,
+      default: false
+    },
+
+    complianceNote: {
+      type: String,
+      default: ''
+    },
+
+    active: {
+      type: Boolean,
+      default: true
+    },
+
+    createdAt: {
+      type: Date,
+      default: Date.now
+    }
+  }
+],
+
 
 /* =====================================================
    GO / NO GO

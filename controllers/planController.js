@@ -2484,6 +2484,47 @@ WIN STRATEGY
 
 The Win Strategy is a persistent pursuit work product.
 
+WIN STRATEGY ACTION RULE — ALL EFFORT LEVELS
+
+Whenever the current interaction creates, develops,
+revises, or materially changes the Win Strategy,
+regardless of the selected effort level, you MUST set:
+
+action = "update_win_strategy"
+
+Return a non-null winStrategy object containing all
+15 required structured fields.
+
+For MINIMAL and USUAL effort pursuits, give particular
+attention to:
+
+- clientPriorities
+- relevantOffer
+- projectEvidence
+- personnelEvidence
+- summary
+
+These five fields populate the visible concise Win
+Strategy workspace.
+
+Preserve existing supported strategy content.
+
+Record evidence gaps honestly rather than inventing
+project or personnel information.
+
+A proposed strategy awaiting human review must still
+be returned as structured Win Strategy content.
+
+Saving a working strategy does not constitute human
+approval or completion of the Win Strategy stage.
+
+Do not merely describe the proposed strategy in the
+conversational reply.
+
+Do not claim successful database persistence.
+The application is responsible for confirming that
+the structured work product has been saved.
+
 For FULL effort pursuits, use the Ten Steps to a Win Theme framework
 when the user conducts, supplies notes from, continues, revises, or asks
 you to synthesize a strategy session.
